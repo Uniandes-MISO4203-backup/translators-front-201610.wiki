@@ -13,7 +13,7 @@
 * [R005 Create translation request](R005 Create translation request)
 * [R006 Edit translation request](R006 Edit translation request)
 * [R007 Delete translation request](R007 Delete translation request)
-* [R008 Create correction request](R008 Create skill)
+* [R008 Create correction request](R008 Create correction request)
 * [R009 Edit correction request](R009 Edit correction request)
 * [R010 Delete correction request](R010 Delete correction request)
 * [R011 Add language](R011 Add language)
