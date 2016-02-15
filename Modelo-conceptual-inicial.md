@@ -1,4 +1,4 @@
-## Diagrama de clases inicial
+
 
 ![](http://i67.tinypic.com/2v0zw2d.png)
 
