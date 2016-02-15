@@ -2,7 +2,7 @@
 
 ## Inicial
    * [Descripción global del proyecto](https://goo.gl/wbfvBM)
-   * [Modelo conceptual inicial](Diagrama de clases)
+   * [Modelo conceptual inicial](Modelo conceptual inicial)
    * [Casos de Uso](Casos de Uso)
 
 ## Ciclo 1
