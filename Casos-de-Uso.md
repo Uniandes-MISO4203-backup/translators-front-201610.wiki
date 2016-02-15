@@ -1,6 +1,6 @@
 ## **Diagrama de casos de uso**
 
-![](http://i66.tinypic.com/ixta20.png)
+![](http://i65.tinypic.com/2ck3kl.png)
 
 ## Casos de uso **Translators**
 
