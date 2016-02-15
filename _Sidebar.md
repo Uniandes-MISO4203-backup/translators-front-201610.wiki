@@ -1,4 +1,3 @@
-# Contenido
 
 ## Inicial
    * [Descripción global del proyecto](https://goo.gl/wbfvBM)
