@@ -1,4 +1,3 @@
-
 ## Inicial
    * [Descripción global del proyecto](https://goo.gl/wbfvBM)
    * [Modelo conceptual inicial](Modelo conceptual inicial)
