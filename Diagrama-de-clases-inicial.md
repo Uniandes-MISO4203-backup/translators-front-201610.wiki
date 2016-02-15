@@ -11,4 +11,4 @@
 | TranslationRequest | Requerimiento de un servicio de traducción que define un Customer en el sistema.                                                           |
 | CorrectionRequest  | Requerimiento de un servicio de corrección que define un Customer en el sistema.                                                           |
 | Status             | Indica si el requerimiento de servicio está abierto, cerrado, en curso.                                                                    |
-| Skills             | Indica el conjunto de habilidades que debe tener el translator para que pueda ser seleccionado como candidato a atender las solicitudes..  |
+| Skills             | Indica el conjunto de habilidades que debe tener el translator para que pueda ser seleccionado como candidato a atender las solicitudes.  |
