@@ -1,6 +1,12 @@
 # Contenido
 
-* [Necesidades iniciales](Necesidades Iniciales)
-* [Diagrama de clases](Diagrama de clases)
-* [Casos de Uso](Casos de Uso)
+## Inicial
+   * [Descripción global del proyecto](https://goo.gl/wbfvBM)
+   * [Modelo conceptual inicial](Diagrama de clases)
+   * [Casos de Uso](Casos de Uso)
 
+## Ciclo 1
+
+## Ciclo 2
+
+## Ciclo 3
