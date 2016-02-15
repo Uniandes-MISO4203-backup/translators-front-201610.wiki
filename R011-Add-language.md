@@ -4,7 +4,7 @@
 |Nombre caso de uso:| Add language |
 |Autor: | Diego Ruiz |
 |Actor:| Translator |
-|Resumen:| El actor agrega un lenguaje en la aplicación |
+|Resumen:| El actor agrega un idioma la aplicación |
 |Precondición: | El usuario debe estar autenticado en la aplicación, y tener el rol de traductor |
 |Curso básico de eventos:| 1. El usuario selecciona la opción _Skills_ del menú principal en la aplicación. |
 |                        | 2. EL usuario selecciona la opción _Select_ para la solicitud a borrar.|
