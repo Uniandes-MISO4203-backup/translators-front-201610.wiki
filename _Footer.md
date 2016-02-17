@@ -1,3 +1,3 @@
 <div style="
     display: inline-flex;
-"><img src="https://camo.githubusercontent.com/2782af7c0d51067efd1c12b31ac77bb60eae7293/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f372f37322f5468655f546f7765725f6f665f426162656c2e6a7067" data-canonical-src="https://upload.wikimedia.org/wikipedia/commons/7/72/The_Tower_of_Babel.jpg"><img src="http://www.magneticstate.com/blogdept/wp-content/uploads/2015/04/Inc-Magazine-Logo.jpg"><div><p></p></div></div>
+"><img width="300" src="https://camo.githubusercontent.com/2782af7c0d51067efd1c12b31ac77bb60eae7293/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f372f37322f5468655f546f7765725f6f665f426162656c2e6a7067" data-canonical-src="https://upload.wikimedia.org/wikipedia/commons/7/72/The_Tower_of_Babel.jpg"><img src="http://www.magneticstate.com/blogdept/wp-content/uploads/2015/04/Inc-Magazine-Logo.jpg"><div><p></p></div></div>
