@@ -1,1 +1,1 @@
-<img src="https://www.google.com.co/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiYxLnNyf3KAhVG9x4KHbvNDvkQjRwIBw&url=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AThe_Tower_of_Babel.jpg&bvm=bv.114195076,d.dmo&psig=AFQjCNFOsWLkPaxTtkrwjMwxLNQiQnhF1Q&ust=1455756453121163"/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/72/The_Tower_of_Babel.jpg"/>
