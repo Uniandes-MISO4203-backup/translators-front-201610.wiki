@@ -1,6 +1,6 @@
 # Babel Inc
 ## Integrantes
-* German Rojas ()
+* German Rojas Muñoz ()
 * Nicolás Bonet Gonzalez (n.bonet2476)
 * Ernesto Soto ()
 * Jhony ()
