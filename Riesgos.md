@@ -20,3 +20,9 @@ El equipo trabajará en pares para mantener motivación, coordinación y preveni
    Jhony y Germán
 
 Las reuniones de todo el grupo se realizan de manera virtual y con objetivos precisos.
+
+## Capacitación de nuevos integrantes
+
+Si llegan nuevos integrantes al equipo que no se capaciten correctamente, entonces podrá bajar la calidad del producto y se incurrirá en demoras para las entregas.
+
+El equipo debe capacitar a cualquier nuevo integrante sobre las tecnologías, la arquitectura, los objetivos del proyecto y los requerimientos que se han desarrollado y los que están planeados para los próximos ciclos. De esta forma, será claro el estado del proyecto y hacia cómo debe avanzar el producto.
