@@ -20,3 +20,5 @@ Las reuniones de todo el grupo se realizan de manera virtual y con objetivos pre
 Las reuniones presenciales se efectúan en pares por temas de disponibilidad y flexibilidad de horarios.
 
  * ##Riesgo 4
+
+Las reuniones de todo el grupo se realizan de manera virtual y con objetivos precisos.
