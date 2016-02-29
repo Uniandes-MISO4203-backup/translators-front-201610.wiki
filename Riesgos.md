@@ -1,7 +1,9 @@
 # Riesgos
  * ##Riesgo 1
 
- * ##Riesgo 2
+ * ##Claridad de requerimientos en el equipo
+
+Para que el equipo logre entender los requerimientos, es necesario que haya un responsable directo de la comunicación efectiva con el cliente y con el equipo, este puede ser el product owner. Éste, debe conocer las expectativas del cliente, hacerle entender las limitaciones de alcance, mantenerlo informado del avance y gestionar entregas progresivas del proyecto, que constantemente permitan validar la expectativa del cliente con la realidad del proyecto y así reducir la incertidumbre.
 
  * ##Trabajo organizado y coordinado
 
