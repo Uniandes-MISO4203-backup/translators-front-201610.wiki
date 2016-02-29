@@ -1,1 +1,0 @@
-<a href="https://docs.google.com/document/d/1P75t5fnc6rQySDIvFIhWwNRFg-j7T_Yc-4bA5qUG3v8/edit?usp=sharing">Arquitectura del sistema</a>
