@@ -1,5 +1,7 @@
 # Riesgos
- * ##Riesgo 1
+ * ##Entendimiento de la arquitectura
+
+Con el fin de tener claros los conocimientos de la arquitectura, se podrá preguntar en cualquier momento a Nicolás Bonet (integrante del grupo) con el fin de aclarar las dudas que se tengan sobre la misma en base a que dicho integrante ya conoce la aplicación por el trabajo realizado sobre la misma. Adicionalmente, se deberá hacer un estudio previo completo de la arquitectura, acompañado por la explicación en la Wiki del curso, para aclarar los más que se pueda cada uno de los componentes del sistema.
 
  * ##Claridad de requerimientos en el equipo
 
@@ -20,7 +22,3 @@ El equipo trabajará en pares para mantener motivación, coordinación y preveni
 Las reuniones de todo el grupo se realizan de manera virtual y con objetivos precisos.
 
 Las reuniones presenciales se efectúan en pares por temas de disponibilidad y flexibilidad de horarios.
-
- * ##Riesgo 4
-
-Las reuniones de todo el grupo se realizan de manera virtual y con objetivos precisos.
