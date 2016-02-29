@@ -7,7 +7,7 @@
 ## Ciclo 1
    * [Riesgos](Riesgos)
    * [Plan Semanal](https://docs.google.com/spreadsheets/d/1YDPhMIDkWjR5q-s9TrDWyQDzWSRgePFZFabFbbAmR50/edit?usp=sharing)
-
+   * [Arquitectura](https://docs.google.com/document/d/1P75t5fnc6rQySDIvFIhWwNRFg-j7T_Yc-4bA5qUG3v8/edit?usp=sharing)
 ## Ciclo 2
 
 ## Ciclo 3
