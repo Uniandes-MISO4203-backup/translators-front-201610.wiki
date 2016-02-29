@@ -6,6 +6,7 @@
 
 ## Ciclo 1
    * [Riesgos](Riesgos)
+   * [Plan Semanal](https://docs.google.com/spreadsheets/d/1YDPhMIDkWjR5q-s9TrDWyQDzWSRgePFZFabFbbAmR50/edit?usp=sharing)
 
 ## Ciclo 2
 
