@@ -2,11 +2,11 @@
 ## Integrantes
 * German Rojas Muñoz ()
 * Nicolás Bonet Gonzalez (n.bonet2476)
-* Ernesto Soto ()
-* Jhony ()
+* Ernesto Soto Meléndez (e.soto162)
+* Jhony Toro ()
 
 ## Roles
 * Lider del grupo: German Rojas
 * Lider de desarrollo: Nicolás Bonet Gonzalez
 * Lider de soporte: Ernesto Soto
-* Lider de planeación: Jhony
+* Lider de planeación: Jhony Toro
