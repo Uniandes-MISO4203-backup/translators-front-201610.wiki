@@ -11,6 +11,7 @@
    * [Plan Semanal](https://docs.google.com/spreadsheets/d/1YDPhMIDkWjR5q-s9TrDWyQDzWSRgePFZFabFbbAmR50/edit?usp=sharing)
    * [Arquitectura](https://docs.google.com/document/d/1P75t5fnc6rQySDIvFIhWwNRFg-j7T_Yc-4bA5qUG3v8/edit?usp=sharing)
    * [Calidad Actual del código](https://docs.google.com/document/d/1_4k9HltDo0ozs8d05TSScqYqZuaz3WTSwYVHxFMT3zQ/edit?usp=sharing)
+   * [Postmorten](https://docs.google.com/presentation/d/16C0v7jEQpdpm1EV3SRQAfHBARmggw4iYeHHJabFmAfo/edit?usp=sharing)
 
 ## Ciclo 2
 
