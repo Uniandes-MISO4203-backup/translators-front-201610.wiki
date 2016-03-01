@@ -17,7 +17,6 @@ Como se menciono anteriormente las reuniones se harán en Skype, se pretende que
 ## Calidad
 * SonarQube será el referente para saber la deuda tecnica que se tenga, la cual no debe ser superior a 2 dias.
 * Se espera que por cada ciclo no hayan más de dos errores en Travis por problemas de compilación, siempre y cuando estos no sean ajenos al trabajo de los integrantes del grupo, E.j. que una dependencia no se encuentre disponible y el sistema de un error.
-* 
 
 ## Entregas a tiempo
 Las entregas de los proyectos deben hacerse antes de la fecha de corte, por la disposición de los miembros de trabajo 
