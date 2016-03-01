@@ -1,9 +1,9 @@
 # Babel Inc
 ## Integrantes
-* German Rojas Muñoz ()
+* German Rojas Muñoz (gl.rojas10)
 * Nicolás Bonet Gonzalez (n.bonet2476)
 * Ernesto Soto Meléndez (e.soto162)
-* Jhony Toro ()
+* Jhony Toro (jm.toro10)
 
 ## Roles
 * Lider del grupo: German Rojas
