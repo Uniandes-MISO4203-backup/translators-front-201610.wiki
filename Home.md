@@ -1,12 +1,14 @@
 # Babel Inc
 ## Integrantes
-* German Rojas Muñoz (gl.rojas10)
-* Nicolás Bonet Gonzalez (n.bonet2476)
-* Ernesto Soto Meléndez (e.soto162)
-* Jhony Toro (jm.toro10)
-
-## Roles
-* Lider del grupo: German Rojas
-* Lider de desarrollo: Nicolás Bonet Gonzalez
-* Lider de soporte: Ernesto Soto
-* Lider de planeación: Jhony Toro
+* German Rojas Muñoz
+     * Rol: Lider del grupo
+     * Login: gl.rojas10
+* Nicolás Bonet Gonzalez
+     * Rol: Lider de desarrollo
+     * Login: n.bonet2476
+* Ernesto Soto Meléndez
+     * Rol: Lider de soporte
+     * Login: e.soto162
+* Jhony Toro
+     * Rol: Lider de planeación
+     * Login: jm.toro10
