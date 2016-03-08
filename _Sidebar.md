@@ -14,5 +14,9 @@
    * [Postmorten](https://docs.google.com/presentation/d/16C0v7jEQpdpm1EV3SRQAfHBARmggw4iYeHHJabFmAfo/edit?usp=sharing)
 
 ## Ciclo 2
+   * [Objetivos](Objetivos ciclo 2)
+   * [Riesgos](https://isis2603.teamwork.com/projects/213645-miso4203-babel-inc/riskregister)
+   * [Criterio](Criterio seleccion ciclo 2)
+   * [Plan Semanal](https://docs.google.com/spreadsheets/d/1YDPhMIDkWjR5q-s9TrDWyQDzWSRgePFZFabFbbAmR50/edit?usp=sharing)
 
 ## Ciclo 3
