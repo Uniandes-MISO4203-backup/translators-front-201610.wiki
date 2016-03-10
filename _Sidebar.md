@@ -18,5 +18,6 @@
    * [Riesgos](https://isis2603.teamwork.com/projects/213645-miso4203-babel-inc/riskregister)
    * [Criterio selección de requerimeintos](Criterio seleccion ciclo 2)
    * [Plan Semanal](https://docs.google.com/spreadsheets/d/1YDPhMIDkWjR5q-s9TrDWyQDzWSRgePFZFabFbbAmR50/edit?usp=sharing)
+   * [Requerimientos Ciclo 2](https://docs.google.com/spreadsheets/d/1KakVCKCCIx8Vbc-whWoNV76E9VcQiJF6_MnF-e2vD8k/edit?usp=sharing)
 
 ## Ciclo 3
