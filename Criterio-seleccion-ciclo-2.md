@@ -1,5 +1,5 @@
 # Selección de requerimientos
-La selección de requerimientos se ha hecho de forma individual en base a los siguientes criterios de cada integrante:
+La selección de requerimientos se ha hecho de forma individual con base en los siguientes criterios de cada integrante:
 
 * Conocimiento de la arquitectura de la aplicación.
 * Nivel de esfuerzo y dificultad que cree que puede manejar para el requerimiento seleccionado.
