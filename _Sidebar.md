@@ -19,5 +19,7 @@
    * [Criterio selección de requerimeintos](Criterio seleccion ciclo 2)
    * [Plan Semanal](https://docs.google.com/spreadsheets/d/1YDPhMIDkWjR5q-s9TrDWyQDzWSRgePFZFabFbbAmR50/edit?usp=sharing)
    * [Requerimientos Ciclo 2](https://docs.google.com/spreadsheets/d/1KakVCKCCIx8Vbc-whWoNV76E9VcQiJF6_MnF-e2vD8k/edit?usp=sharing)
+   * [Postmorten](https://docs.google.com/presentation/d/1q6izEB0kX25gkEfocpI2HEE-FuPqF824HogWYHj05sA/edit#slide=id.g10409c026f_2_2)
+   * [Calidad Actual del código (slides 6-9)](https://docs.google.com/document/d/1_4k9HltDo0ozs8d05TSScqYqZuaz3WTSwYVHxFMT3zQ/edit?usp=sharing)
 
 ## Ciclo 3
