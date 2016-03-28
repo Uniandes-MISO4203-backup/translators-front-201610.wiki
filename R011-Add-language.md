@@ -12,4 +12,4 @@
 |                        | 5. La usuario selecciona su idioma, selecciona _Add_ y luego _OK_ |
 |                        | 6. La aplicación guarda el idioma como habilidad para el traductor |
 |Postcondición:| La aplicación ha agregado el idioma al traductor|
-|Caminos de excepción: |En el paso 1 seleccionar otro menú.|
+|Caminos de excepción: ||
