@@ -10,4 +10,4 @@
 |                        | 2. EL usuario selecciona la opción _Delete_ sobre el idioma a borrar|
 |                        | 3. La aplicación borra el idioma del traductor|
 |Postcondición:| La aplicación ha borrado el idioma al traductor|
-|Caminos de excepción: |En el paso 1 seleccionar otro menú, no tener idiomas creados.|
+|Caminos de excepción: ||
