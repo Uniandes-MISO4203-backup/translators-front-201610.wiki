@@ -19,6 +19,6 @@
    * [Criterio selección de requerimientos](Criterio selección ciclo 2)
    * [Plan Semanal](https://docs.google.com/spreadsheets/d/1YDPhMIDkWjR5q-s9TrDWyQDzWSRgePFZFabFbbAmR50/edit?usp=sharing)
    * [Requerimientos Ciclo 2](https://docs.google.com/spreadsheets/d/1KakVCKCCIx8Vbc-whWoNV76E9VcQiJF6_MnF-e2vD8k/edit?usp=sharing)
-   * [Postmorten (incluye calidad actual del código y plan de valor ganado)](https://docs.google.com/presentation/d/1q6izEB0kX25gkEfocpI2HEE-FuPqF824HogWYHj05sA/edit#slide=id.g10409c026f_2_2)
+   * [Postmorten (incluye calidad actual del código y plan de valor ganado)](https://docs.google.com/presentation/d/1q6izEB0kX25gkEfocpI2HEE-FuPqF824HogWYHj05sA/edit?usp=sharing)
 
 ## Ciclo 3
