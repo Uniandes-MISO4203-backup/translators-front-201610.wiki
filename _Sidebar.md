@@ -22,3 +22,6 @@
    * [Postmorten (incluye calidad actual del código y plan de valor ganado)](https://docs.google.com/presentation/d/1q6izEB0kX25gkEfocpI2HEE-FuPqF824HogWYHj05sA/edit?usp=sharing)
 
 ## Ciclo 3
+   * [Objetivos](Objetivos ciclo 3)
+   * [Riesgos](https://isis2603.teamwork.com/projects/213645-miso4203-babel-inc/riskregister)
+   * [Criterio selección de requerimientos](Criterio selección ciclo 3)
