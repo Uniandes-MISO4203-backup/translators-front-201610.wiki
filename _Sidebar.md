@@ -27,4 +27,5 @@
    * [Criterio selección de requerimientos](Criterio selección ciclo 3)
    * [Lista de chequeo](https://docs.google.com/spreadsheets/d/1jVqMYyggERa8-6RA861aiXwBBtRbaWWZFpQiwQydQ9U)
    * [Plan de Calidad] (https://docs.google.com/spreadsheets/d/1Q_9Gtki0oZkt2drkKWHE-cfPcq1ZGfnb9e3t6lBxex4)
+   * [Plan Semanal](https://docs.google.com/spreadsheets/d/1ETDZH1mRM19CImUHpiXK6DgCxwWtvDFxfoj44R9IVew)
    * [Presentación de la estrategia] (https://docs.google.com/presentation/d/1icn9W3R9exi7_G5RX5X3t7ad6GzXpM5jOGwlKOCIVMw/edit?usp=sharing)
