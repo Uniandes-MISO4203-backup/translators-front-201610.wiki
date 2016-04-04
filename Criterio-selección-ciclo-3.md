@@ -1,25 +1,13 @@
-# Objetivos Ciclo 3
+# Criterios de selección ciclo 3
 
-## Realizar mejoras al proceso de desarrollo
-Cada integrante estudiara las conclusiones del ciclo 3 y se encargara de hacer cumplir las reglas individuales con el fin de garantizar una mejora en los procesos de desarrollo del grupo.
+## Selección de requerimientos para ciclo 3
 
-#### Medida
-Cumple si las implementaciones personales han sido realizadas.
+Para el presente ciclo se seleccionaron aquellos requerimientos que son pre-requisitos de los demás y que además se consideran son de mayor valor para el cliente final con un menor riesgo de implementación.
 
-## Implementación de requerimientos dados por el cliente
-Cada integrante tiene asignado unos requerimientos a cumplir, los cuales son basados en requisitos dados por el mismo cliente lo que implica que debe hacerse con unos parametros distintos a lo que se tenia en los ciclos anterior. Debe encargarse de la implementación de la funcionalidad descrita.
+## Asignación de requerimientos
 
-#### Medida
-Se espera tener el funcionamiento en la app al final del ciclo, en base a los requerimientos que dio el cliente y a la reunión inicial que se tenga con el mismo. Los commits serán útiles para dicha medida.
+Los requerimientos se asignaron teniendo en cuenta 3 aspectos fundamentales:
 
-## Reducción de deuda técnica
-La deuda técnica ha pasado inadvertida durante los ciclos anteriores, por lo que ahora será importante tener en cuenta el trabajo necesario para reducirla de modo significativo al finalizar el ciclo.
-
-#### Medida
-La deuda técnica deberá reducirse a la mitad, una vez finalizado el ciclo.
-
-## Implementación de pruebas
-Las pruebas serán otro componente que deberá aparecer en nuestro listado de prioridades y será tenido en cuenta para garantizar que el código escrito en el presente ciclo y los anteriores sea de calidad.
-
-#### Medida
-La cobertura de pruebas al finalizar el ciclo deberá ser mayor al 60%
+* Esfuerzo y conocimientos requeridos.
+* Necesidad de trabajo en otras areas (como pruebas y reducción de deuda técnica).
+* Criterio de selección de cada integrante.
