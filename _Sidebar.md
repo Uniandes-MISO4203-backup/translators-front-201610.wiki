@@ -25,3 +25,4 @@
    * [Objetivos](Objetivos ciclo 3)
    * [Riesgos](https://isis2603.teamwork.com/projects/213645-miso4203-babel-inc/riskregister)
    * [Criterio selección de requerimientos](Criterio selección ciclo 3)
+   * [Lista de chequeo](https://docs.google.com/spreadsheets/d/1jVqMYyggERa8-6RA861aiXwBBtRbaWWZFpQiwQydQ9U)
