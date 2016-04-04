@@ -26,3 +26,4 @@
    * [Riesgos](https://isis2603.teamwork.com/projects/213645-miso4203-babel-inc/riskregister)
    * [Criterio selección de requerimientos](Criterio selección ciclo 3)
    * [Lista de chequeo](https://docs.google.com/spreadsheets/d/1jVqMYyggERa8-6RA861aiXwBBtRbaWWZFpQiwQydQ9U)
+   * [Plan de Calidad] (https://docs.google.com/spreadsheets/d/1Q_9Gtki0oZkt2drkKWHE-cfPcq1ZGfnb9e3t6lBxex4)
