@@ -17,3 +17,9 @@ La deuda técnica ha pasado inadvertida durante los ciclos anteriores, por lo qu
 
 #### Medida
 La deuda técnica deberá reducirse a la mitad, una vez finalizado el ciclo.
+
+## Implementación de pruebas
+Las pruebas serán otro componente que deberá aparecer en nuestro listado de prioridades y será tenido en cuenta para garantizar que el código escrito en el presente ciclo y los anteriores sea de calidad.
+
+#### Medida
+La cobertura de pruebas al finalizar el ciclo deberá ser mayor al 60%
