@@ -3,7 +3,10 @@
 ## Realizar mejoras al proceso de desarrollo
 Cada integrante estudiara las conclusiones del ciclo 3 y se encargara de hacer cumplir las reglas individuales con el fin de garantizar una mejora en los procesos de desarrollo del grupo.
 
-#### Medida
+#### Métrica
+
+M = N. Checks. Comp / N. Checks. Prop.
+
 Cumple si las implementaciones personales han sido realizadas.
 
 ## Implementación de requerimientos dados por el cliente
