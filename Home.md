@@ -1,8 +1,8 @@
 # Babel Inc
 
 ## Estado del proyecto
-* Front-end: ![Estado backend](https://travis-ci.org/MISO4203-201610/translators-front.png)
-* Back-end: ![Estado backend](https://travis-ci.org/MISO4203-201610/translators-back.png)
+* Front-end: [![Estado frontend](https://travis-ci.org/MISO4203-201610/translators-front.png)](https://travis-ci.org/MISO4203-201610/translators-front)
+* Back-end: [![Estado backend](https://travis-ci.org/MISO4203-201610/translators-back.png)](https://travis-ci.org/MISO4203-201610/translators-back)
 
 ## Integrantes
 * German Rojas Muñoz
