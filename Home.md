@@ -1,7 +1,9 @@
 # Babel Inc
+
 ## Estado del proyecto
-* Front-end: [Estado backend](https://travis-ci.org/MISO4203-201610/translators-front.svg)
-* Back-end: [Estado backend](https://travis-ci.org/MISO4203-201610/translators-back.svg)
+* Front-end: [Estado backend](https://travis-ci.org/MISO4203-201610/translators-front.png)
+* Back-end: [Estado backend](https://travis-ci.org/MISO4203-201610/translators-back.png)
+
 ## Integrantes
 * German Rojas Muñoz
      * Rol: Lider del grupo
