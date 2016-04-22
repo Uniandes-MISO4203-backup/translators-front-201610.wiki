@@ -1,4 +1,3 @@
-
 {|
 ! No
 ! Objetivo
@@ -6,9 +5,16 @@
 ! Medición
 ! Meta
 |-
-| 1
+| 1.
 | Mejorar la comunicación del grupo.
 | Cada vez que un miembro del equipo descubra un error o presente una idea que sirva para el funcionamiento general del equipo, la suba como comentario en la wiki ( crearemos una nueva sección de comentarios) identificando el usuario, el problema y la solución.
 |Por medio de una encuesta(por miembro), al final del ciclo se identifiquen los problemas hallados, su solución y si fue registrada en la wiki.
 |Que cada miembro tenga por lo menos dos registros en la wiki.
+|-
+|2.
+|Gestión de Prioridades
+|Cada vez que algún miembro del equipo presente retrasos en la ejecución de alguna tarea asignada, se registrará en la wiki (por cualquier miembro del equipo )  el retraso y la persona encargada.
+|Al final del ciclo se contarán los registros de retrasos en la wiki.
+|Menos de dos anotaciones en la wiki por miembro.
+
 |}
