@@ -33,3 +33,4 @@
 
 ## Ciclo 4
    * [Objetivos](Objetivos Ciclo 4)
+   * [Reporte de Errores] (Errores Ciclo 4)
