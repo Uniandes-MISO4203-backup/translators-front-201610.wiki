@@ -14,7 +14,7 @@
 |2.
 |Gestión de Prioridades
 |Cada vez que algún miembro del equipo presente retrasos en la ejecución de alguna tarea asignada, se registrará en el teamwork  etiquetando la tarea como "retrasada" (por cualquier miembro del equipo).
-|Al final del ciclo se contarán los registros de retrasos.
+|Al final del ciclo se contarán los registros de retrasos y se documentarán en la Wiki
 |Menos de dos retrasos por miembro.
 
 |}
