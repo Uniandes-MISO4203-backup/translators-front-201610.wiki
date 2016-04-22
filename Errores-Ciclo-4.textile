@@ -1,0 +1,2 @@
+|Descripción Error/Evento|Solución|Miembro Equipo|
+|ejemplo|Ejemplo|l.badillo10|
