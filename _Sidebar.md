@@ -33,6 +33,7 @@
 
 ## Ciclo 4
    * [Objetivos](Objetivos Ciclo 4)
+   * [Requerimientos Funcionales] 
    * [Riesgos](https://isis2603.teamwork.com/projects/213645-miso4203-babel-inc/riskregister)
    * [Reporte de Errores] (Errores Ciclo 4)
    * [Post mortem] (https://docs.google.com/presentation/d/14lEAvsla8zXYgBT1f0udqWs7F-ghCpNvsP-RY8yFlUo/edit?usp=sharing)
