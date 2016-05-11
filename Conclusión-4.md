@@ -37,9 +37,13 @@ La siguiente tabla muestra el estado final de los requerimientos del ciclo 4.
 # Cubrimiento de pruebas
 
 Las siguientes gráficas muestran el cubrimiento de pruebas al finalizar el ciclo 4.
-Front
+
+**Cubrimiento Front**
+
 ![image](https://cloud.githubusercontent.com/assets/2312513/15186660/7e664f82-1763-11e6-8ef7-47c2f5adeee0.png)
-Back
+
+**Cubrimiento Back**
+
 ![image](https://cloud.githubusercontent.com/assets/2312513/15186642/72d22f9c-1763-11e6-94ab-47c27f6c9b90.png)
 
 # Costos de calidad
