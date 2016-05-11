@@ -4,11 +4,11 @@ A continuación se presentan las reflexiones de cada miembro del equipo
 
 | Integrante           | Reflexión |
 |----------------------|-----------|
-| Germán Rojas         |           |
+| Germán Rojas         | Mejorar tiempos acordados para las entregas. |
 | Ernesto Soto         | Ser más comprometido con las reuniones, más participativo en el grupo. |
 | Ludwing Badillo      | Escuchar mejor las sugerencias del equipo. Mejorar en mi comunicación.  |
-| Juan Camilo Cerquera | Mayor participación en las reuniones |
-| Ernesto Nobmann      | Mejorar organización de tareas y trabajo|
+| Juan Camilo Cerquera | Mayor participación en las reuniones. |
+| Ernesto Nobmann      | Mejorar organización de tareas y trabajo. |
 
 # Métricas de producto
 
