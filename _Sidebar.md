@@ -35,7 +35,7 @@
    * [Objetivos](Objetivos Ciclo 4)
    * [Requerimientos Funcionales] (https://docs.google.com/document/d/19NItRWzOsDxn5jELUL_I7uY8Zyc3XONAJPbPL4oT4go/edit#)
    * [Riesgos](https://isis2603.teamwork.com/projects/213645-miso4203-babel-inc/riskregister)
-   * [Lanzamiento y estrategia Ciclo 4](Lanzamiento y estrategia Ciclo 4)
+   * [Lanzamiento y estrategia](Lanzamiento y estrategia Ciclo 4)
    * [Planeación y Seguimiento](Planeación y Seguimiento Ciclo 4)
    * [Conclusión](Conclusión 4)
    * [Presentación] (https://docs.google.com/presentation/d/14lEAvsla8zXYgBT1f0udqWs7F-ghCpNvsP-RY8yFlUo/edit?usp=sharing)
