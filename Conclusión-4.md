@@ -7,7 +7,7 @@ A continuación se presentan las reflexiones de cada miembro del equipo
 | Germán Rojas         |           |
 | Ernesto Soto         | Ser más comprometido con las reuniones, más participativo en el grupo. |
 | Ludwing Badillo      |           |
-| Juan Camilo Cerquera |           |
+| Juan Camilo Cerquera | Mayor participación en las reuniones |
 | Ernesto Nobmann      | Mejorar organización de tareas y trabajo|
 
 # Métricas de producto
