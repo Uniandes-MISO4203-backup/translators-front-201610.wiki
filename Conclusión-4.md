@@ -8,7 +8,7 @@ A continuación se presentan las reflexiones de cada miembro del equipo
 | Ernesto Soto         |           |
 | Ludwing Badillo      |           |
 | Juan Camilo Cerquera |           |
-| Ernesto Nobmann      |           |
+| Ernesto Nobmann      | Mejorar organización de tareas y trabajo|
 
 # Métricas de producto
 
