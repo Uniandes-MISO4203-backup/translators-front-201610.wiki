@@ -101,3 +101,7 @@ Con base en la tabla anterior, podemos ver que el tiempo del costo de calidad co
   * Incumplir compromisos
   * Dejar de hacer
   * Sobrecargar de trabajo la última semana del ciclo, especialmente en lo que a no funcional se refiere.
+
+# Presentación
+
+En el siguiente link se encuentra la presentación del ciclo, [link](https://docs.google.com/presentation/d/14lEAvsla8zXYgBT1f0udqWs7F-ghCpNvsP-RY8yFlUo/edit?usp=sharing).
