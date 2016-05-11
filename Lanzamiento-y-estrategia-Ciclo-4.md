@@ -2,11 +2,11 @@
 
 Debido a la llegada de nuevos integrantes, se definieron los roles para cada integrante del nuevo equipo, a continuación se presentan los roles para cada miembro:
 
-* Líder de Desarrollo: Germán Rojas
-* Lider de Calidad: Ernesto Soto
-* Líder de Arquitectura: Ludgwin Badillo
-* Lider de Pruebas: Juan Camilo Cerquera
-* Líder de Versionamiento: Ernesto Nobmann
+* Líder del grupo: Germán Rojas
+* Lider de soporte: Ernesto Soto
+* Líder Front: Ludgwin Badillo
+* Líder de planeación: Juan Camilo Cerquera
+* Lider de releases: Ernesto Nobmann
 
 Teniendo en cuenta los planes de mejora del ciclo 3, se decidieron los siguientes objetivos y las siguientes métricas para el ciclo:
 
