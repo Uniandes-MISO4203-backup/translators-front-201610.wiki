@@ -14,13 +14,14 @@ A continuación se presentan las reflexiones de cada miembro del equipo
 
 A continuación se presentan las métricas de producto al finalizar el ciclo 4.
 
-| Ciclo 3           |      |
-|-------------------|------|
-| Front             | 1525 |
-| Servicios         | 1169 |
-| Lógica            | 1030 |
-| Pruebas Front     | 395  |
-| Pruebas Servicios | 1592 |
+|    Descripción    | Ciclo 3 | Ciclo 4 |
+|:-----------------:|:-------:|:-------:|
+|       Front       |   1525  |   2046  |
+|     Servicios     |   1169  |   1857  |
+|       Lógica      |   1030  |   1410  |
+|   Pruebas Front   |   395   |   490   |
+| Pruebas Servicios |   1592  |   1713  |
+|   Pruebas Lógica  |   1553  |   2225  |
 
 # Requerimientos
 
