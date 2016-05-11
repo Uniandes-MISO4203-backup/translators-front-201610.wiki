@@ -5,7 +5,7 @@ A continuación se presentan las reflexiones de cada miembro del equipo
 | Integrante           | Reflexión |
 |----------------------|-----------|
 | Germán Rojas         |           |
-| Ernesto Soto         | Ser más cumplido y participativo en las reuniones. Mejorar la comunicación. |
+| Ernesto Soto         | Ser más comprometido con las reuniones, más participativo en el grupo. |
 | Ludwing Badillo      |           |
 | Juan Camilo Cerquera |           |
 | Ernesto Nobmann      | Mejorar organización de tareas y trabajo|
