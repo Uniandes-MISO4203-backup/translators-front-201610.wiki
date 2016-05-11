@@ -71,6 +71,20 @@ Con base en la tabla anterior, podemos ver que el tiempo del costo de calidad co
 
 # Métricas de proceso
 
+Las siguientes gráficas muestran el valor ganado y la productividad del equipo.
+
+**Valor Planeado Acumulado**
+
+![image](https://cloud.githubusercontent.com/assets/2312513/15187645/748566fc-1767-11e6-912a-c753228b00ab.png)
+
+**Valor Ganado Semanal**
+
+![image](https://cloud.githubusercontent.com/assets/2312513/15187670/87731f3e-1767-11e6-827b-dace71021f4a.png)
+
+**Productividad del equipo**
+
+![image](https://cloud.githubusercontent.com/assets/2312513/15187679/96040a2c-1767-11e6-83a4-6bcf8a12b866.png)
+
 # Reflexión Estrella de Mar
 
 * ¿En qué nos fue bien durante el sprint?
